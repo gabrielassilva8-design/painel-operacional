@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Painel Operacional</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    
+    <aside>
+        <h2>Painel Operacional</h2>
+
+        <p>Quantidade de apontamentos: 0</p>
+        <p>Horas operacionais: 0h</p>
+
+        <button id="btn-registros" disabled>
+            Registros
+        </button>
+
+        <footer>
+            <p>Copyright-2026</p>
+        </footer>
+    </aside>
+
+    <main>
+        <header>
+            <h1>Painel Integrado</h1>
+
+            <button id="btn-login">
+                Login 
+            </button>
+        </header>
+
+        <section class="feed-section">
+
+            <h2>Registros operacionais</h2>
+
+            <!-- Barra de filtros -->
+             <nav class="filter-bar">
+
+                <button class="filter-btn active">
+                    Todos
+                </button>
+
+                <button class="filter-btn">
+                    Manutenção 
+                </button>
+
+                <button class="filter-btn">
+                    Inspeção 
+                </button>
+
+                <button class="filter-btn">
+                    Operação
+                </button>
+
+             </nav>
+
+             <!-- Área de registros -->
+              <div class="feed">
+
+                <!-- Primeiro registro -->
+                 <article class="card" data-category="manutenção">
+
+                    <h3>Manutenção de Equipamento</h3>
+
+                    <p><strong>Operador:</strong> Carlos Silva</p>
+                    <p><strong>Deslocamento:</strong> 3.5 km</p>
+                    <p><strong>Tempo de execução:</strong> 1.5h</p>
+                    <p><strong>Eficiência:</strong> 95%</p>
+                    <p><strong>Data:</strong> 08:30 - 23/11/26</p>
+
+                    <div class="card-actions">
+                        
+                        <button class="like-btn" data-count="5">
+                             ♡ <span>5</span>
+                        </button>
+
+                        <button class="comment-btn">
+                            Comentários <span>2</span>
+                        </button>
+
+                    </div>
+
+                    <div class="comments-section" hidden>
+
+                        <div class="comments-list"></div>
+
+                        <input 
+                        type="text"
+                        class="comment-input"
+                        placeholder="Escrever um comentário..."
+                        >
+
+                        <button type="button" class="send-comment">
+                            <img src="assets/send.svg" alt="Enviar">
+                        </button>
+
+                        <p class="comment-error"></p>
+
+                    </div>
+
+                 </article>
+
+                 <!-- Segundo registro-->
+                  <article class="card" data-category="inspeção">
+
+                    <h3>Inspeção de Máquinas</h3>
+
+                    <p><strong>Operador:</strong> Ana Souza</p>
+                    <p><strong>Deslocamento:</strong> 2 km</p>
+                    <p><strong>Tempo de execução:</strong> 2 h</p>
+                    <p><strong>Eficiência:</strong> 90%</p>
+                    <p><strong>Data:</strong> 09:15 - 23/11/26</p>
+
+                    <div class="card-actions">
+                        
+                        <button class="like-btn" data-count="3">
+                             ♡ <span>3</span>
+                        </button>
+
+                        <button class="comment-btn">
+                            Comentários <span>1</span> 
+                        </button>
+
+                    </div>
+
+                      <div class="comments-section" hidden>
+
+                        <div class="comments-list"></div>
+
+                        <input 
+                        type="text"
+                        class="comment-input"
+                        placeholder="Escrever um comentário..."
+                        >
+
+                        <button type="button" class="send-comment">
+                            <img src="assets/send.svg" alt="Enviar">
+                        </button>
+
+                        <p class="comment-error"></p>
+                        
+                    </div>
+
+                  </article>
+
+                  <!-- Terceiro registro -->
+                   <article class="card" data-category="operação">
+
+                    <h3>Operação de Produção</h3>
+
+                    <p><strong>Operador:</strong> Pedro Santos</p>
+                    <p><strong>Deslocamento:</strong> 4 km</p>
+                    <p><strong>Tempo de execução:</strong> 3 h</p>
+                    <p><strong>Eficiência:</strong> 98%</p>
+                    <p><strong>Data:</strong> 10:20 - 23/11/26</p>
+
+                    <div class="card-actions">
+                       
+                        <button class="like-btn" data-count="8">
+                             ♡ <span>8</span>
+                        </button>
+
+                        <button class="comment-btn">
+                            Comentários <span>4</span> 
+                        </button>
+
+                    </div>
+
+                      <div class="comments-section" hidden>
+
+                        <div class="comments-list"></div>
+
+                        <input 
+                        type="text"
+                        class="comment-input"
+                        placeholder="Escrever um comentário..."
+                        >
+
+                        <button type="button" class="send-comment">
+                            <img src="assets/send.svg" alt="Enviar">
+                        </button>
+
+                        <p class="comment-error"></p>
+                        
+                    </div>
+
+                   </article>
+
+                   <!-- Quarto registro-->
+                    <article class="card">
+
+                        <h3>Revisão de Sistema</h3>
+
+                        <p><strong>Operador:</strong> Lucas Oliveira</p>
+                        <p><strong>Deslocamento:</strong> 1.5 km</p>
+                        <p><strong>Tempo de execução:</strong> 1 h</p>
+                        <p><strong>Eficiência:</strong> 92%</p>
+                        <p><strong>Data:</strong> 11:40 - 23/11/26</p>
+
+                        <div class="card-actions">
+
+                            <button class="like-btn" data-count="6">
+                                 ♡ <span>6</span>
+                            </button>
+
+                            <button class="comment-btn">
+                                Comentários <span>3</span> 
+                            </button>
+
+                        </div>
+
+                          <div class="comments-section" hidden>
+
+                        <div class="comments-list"></div>
+
+                        <input 
+                        type="text"
+                        class="comment-input"
+                        placeholder="Escrever um comentário..."
+                        >
+
+                        <button type="button" class="send-comment">
+                            <img src="assets/send.svg" alt="Enviar">
+                        </button>
+
+                        <p class="comment-error"></p>
+                        
+                    </div>
+
+                    </article>
+
+                    <!-- Quinto registro -->
+                     <article class="card" data-category="operação">
+
+                        <h3>Controle de Produção</h3>
+
+                        <p><strong>Operador:</strong> Maria Costa</p>
+                        <p><strong>Deslocamento:</strong> 2.5 km</p>
+                        <p><strong>Tempo de execução:</strong> 2 h</p>
+                        <p><strong>Eficiência:</strong> 96%</p>
+                        <p><strong>Data:</strong> 12:30 - 23/11/26</p>
+
+                        <div class="card-actions">
+                            <button>♡ 2</button>
+                            <button>Comentários 0</button>
+                        </div>
+
+                     </article>
+
+              </div>
+
+              <!-- Paginação -->
+               <nav class="pagination">
+
+                <button id="first-page">Primeira</button>
+
+                <button id="prev-page">Anterior</button>
+
+                <span id="page-info">Página 1</span>
+
+                <button id="next-page">Próxima</button>
+
+                <button id="last-page">Última</button>
+
+               </nav>
+               
+        </section>
+
+    </main>
+
+</body>
+</html>

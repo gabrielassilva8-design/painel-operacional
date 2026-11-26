@@ -1,0 +1,295 @@
+/* 1. Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Fonte e aparência geral */
+body {
+    font-family: 'Inter', sans-serif;
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    min-height: 100vh;
+    background-color: #f4f4f4;
+    color: #333333;
+}
+
+/* Título do painel */
+aside {
+    background-color: #333333;
+    color: #FFFFFF;
+    padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    min-height: 100vh;
+}
+
+aside h2 {
+    color: #FFFFFF;
+    font-size: 22px;
+}
+
+/* Indicadores */
+aside p {
+    color: #FFFFFF;
+    font-size: 14px;
+}
+
+/* Botão registros */
+#btn-registros {
+    background-color: transparent;
+    color: #FFFFFF;
+    border: 1px solid #FFFFFF;
+    padding: 12px;
+    cursor: pointer;
+}
+
+/* Botão desabilitado */
+#btn-registros:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Rodapé Lateral */
+aside footer {
+    margin-top: auto;
+}
+
+/* 4. Conteúdo principal */
+main {
+    padding: 30px;
+}
+
+/* Cabeçalho */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+/* Botão Login */
+#btn-login {
+    background-color: #FFFFFF;
+    color: #333333;
+    border: 1px solid #333333;
+    padding: 10px 25px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* 5. Área de registros */
+main section {
+    background-color: #FFFFFF;
+    padding: 30px;
+    border-radius: 10px;
+    min-height: 250px;
+}
+
+main section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* BARRA DE FILTROS */
+
+.filter-bar {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    background-color: #333333;
+    padding: 15px;
+    margin: 25px 0;
+    border-radius: 6px;
+}
+
+/* BOTÕES DE FILTROS */
+
+.filter-btn {
+    background-color: #333333;
+    color: #FFFFFF;
+    border: 1px solid #FFFFFF;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* FILTRO ATIVO */
+
+.filter-btn.active {
+    background-color: #483DAD;
+    border-color: #483DAD;
+}
+
+/* ORGANIZAÇÃO DOS CARDS */
+
+.feed {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* CARD INDIVIDUAL */
+
+.card {
+    background-color: #FFFFFF;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+/* TÍTULO DO CARD */
+
+.card h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333333;
+}
+
+/* INFORMAÇÕES DO CARD */
+
+.card p {
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+/* BOTÕES DE INTERAÇÃO */
+
+.card-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.card-actions button {
+    background-color: #333333;
+    color: #FFFFFF;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* PAGINAÇÃO */
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.pagination button {
+    background-color: #333333;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Botão desabilitado */
+
+.pagination button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* Informação por página */
+
+#page-info {
+    background-color: #483DAD;
+    color: #FFFFFF;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+/* BOTÃO DE CURTIDA */
+
+.like-btn {
+    background-color: #333333;
+    color: #FFFFFF;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* CURTIDA ATIVADA */
+
+.like-btn.active {
+    color: #FF0000;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.like-btn:hover {
+    opacity: 0.8;
+}
+
+/* ÁREA DE COMENTÁRIOS */
+
+.comments-section {
+    margin-top: 15px;
+    padding: 12px;
+    border-top: 1px solid #ddd;
+}
+
+.comment-input {
+    padding: 10px;
+    width: 75%;
+    border: 1px solid #333333;
+    border-radius: 5px;
+}
+
+.send-comment {
+    background: #333333;
+    border: none;
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.send-comment img {
+    width: 18px;
+    height: 18px;
+}
+
+.comment-error {
+    color: #FF0000;
+    font-size: 12px;
+}
+
+.comment-item {
+    padding: 6px;
+    margin-bottom: 5px;
+}
+
+/* 6. Responsividade */
+@media (max-width: 700px) {
+    body {
+        grid-template-columns: 1fr;
+    }
+
+    aside {
+        min-height: auto;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .feed {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-bar {
+        flex-wrap: wrap;
+    }
+}
